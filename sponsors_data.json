@@ -1,0 +1,3881 @@
+{
+  "last_updated": "2026-06-27",
+  "total_brands": 75,
+  "brands": [
+    {
+      "id": 1,
+      "name": "Palmar",
+      "category": "auto",
+      "industry": "Construcción / Cerámica",
+      "website": "https://www.palmarsa.com.ar",
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Área Comercial",
+          "title": "Contacto Comercial",
+          "email": "info@palmarsa.ar",
+          "phone": "+54 (351) 4961314",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email genérico — sin cargo de marketing confirmado públicamente",
+          "data_sources": [
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Fabricante de ladrillos cerámicos, Av. Piero Astori 1398, Córdoba. Empresa familiar. Decisor probable: dueño/gerente general."
+    },
+    {
+      "id": 2,
+      "name": "Plasticor",
+      "category": "auto",
+      "industry": "Cemento / Construcción",
+      "website": "https://www.lomanegra.com",
+      "linkedin_company": "https://ar.linkedin.com/company/loma-negra-ciasa",
+      "instagram": "@lomanegra",
+      "contacts": [
+        {
+          "name": "Gustavo Ricciardi",
+          "title": "Gerente Comercial y Marketing",
+          "email": "investorrelations@lomanegra.com",
+          "phone": "(011) 4319-3000",
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/gustavo-ricciardi-72388328/",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Gerente Comercial y Marketing de Loma Negra (empresa propietaria de la marca Plasticor)",
+          "data_sources": [
+            "LinkedIn",
+            "Marketers by Adlatina",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "María Victoria Videla",
+          "title": "Coordinadora de Brand Marketing",
+          "email": "lomax@lomax.com.ar",
+          "phone": "(011) 4319-3000",
+          "whatsapp": null,
+          "linkedin": "https://rocketreach.co/maria-videla-email_254658489",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Coordinadora de Brand Marketing de Loma Negra",
+          "data_sources": [
+            "LinkedIn",
+            "RocketReach",
+            "Sitio web (scraping)"
+          ]
+        }
+      ],
+      "notes": "Plasticor es una marca de cemento de albañilería de Loma Negra. Contactar al equipo de marketing de Loma Negra directamente.",
+      "scraped_at": "2026-06-27 19:50"
+    },
+    {
+      "id": 3,
+      "name": "Loma Negra",
+      "category": "auto",
+      "industry": "Cementera",
+      "website": "https://www.lomanegra.com",
+      "linkedin_company": "https://ar.linkedin.com/company/loma-negra-ciasa",
+      "instagram": "@lomanegra",
+      "contacts": [
+        {
+          "name": "Gustavo Ricciardi",
+          "title": "Gerente Comercial y Marketing",
+          "email": "investorrelations@lomanegra.com",
+          "phone": "(011) 4319-3000",
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/gustavo-ricciardi-72388328/",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Gerente Comercial y Marketing, toma decisiones de inversión en comunicación y patrocinios",
+          "data_sources": [
+            "LinkedIn",
+            "Marketers by Adlatina",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "María Victoria Videla",
+          "title": "Coordinadora de Brand Marketing",
+          "email": "lomax@lomax.com.ar",
+          "phone": "(011) 4319-3000",
+          "whatsapp": null,
+          "linkedin": "https://rocketreach.co/maria-videla-email_254658489",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Coordinadora de Brand Marketing, ejecuta acciones de marca",
+          "data_sources": [
+            "LinkedIn",
+            "RocketReach",
+            "Sitio web (scraping)"
+          ]
+        }
+      ],
+      "notes": "Empresa líder en cemento en Argentina con 96+ años. Fuerte presencia en construcción. Dominio: lomanegra.com.ar — patrón email probable: nombre.apellido@lomanegra.com.ar",
+      "scraped_at": "2026-06-27 19:55"
+    },
+    {
+      "id": 4,
+      "name": "Thormetal",
+      "category": "auto",
+      "industry": "Metalúrgica",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@hormetalsa",
+      "contacts": [
+        {
+          "name": "Matias Bascans",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/matias-bascans",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Tomás Bouthemy",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://mx.linkedin.com/in/tomás-bouthemy-7543b931",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección General",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Empresa con presencia online muy limitada. Probablemente PyME familiar — decisor es el dueño.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Empresa metalúrgica con presencia como sponsor en TC. Presencia digital muy baja. Recomendado: búsqueda directa en AFIP por CUIT o contacto vía el equipo al que patrocinan.",
+      "scraped_at": "2026-06-27 20:28"
+    },
+    {
+      "id": 5,
+      "name": "Metkin",
+      "category": "auto",
+      "industry": "Hormigón Elaborado / Construcción",
+      "website": "https://grupometkin.com",
+      "linkedin_company": null,
+      "instagram": "@grupometkin",
+      "contacts": [
+        {
+          "name": "Contacto General",
+          "title": "Gerencia / Dirección",
+          "email": "info@grupometkin.com",
+          "phone": "+54 9 223 345 4900",
+          "whatsapp": "+54 9 223 345 4900",
+          "linkedin": null,
+          "instagram": "@grupometkin",
+          "score": 2,
+          "score_reason": "Email y WhatsApp oficiales de la empresa. Empresa de tamaño medio — decisor probable es dueño o gerente general.",
+          "data_sources": [
+            "Sitio web",
+            "Google Maps",
+            "Instagram"
+          ]
+        }
+      ],
+      "notes": "Hormigón Elaborado. Alfredo Lepera 9600, Mar del Plata, Buenos Aires. Empresa local con presencia en Copa del Club Náutico Mar del Plata."
+    },
+    {
+      "id": 6,
+      "name": "Pretan",
+      "category": "auto",
+      "industry": "Construcción / Prefabricados de Hormigón",
+      "website": "https://pretan.com.ar",
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Área de Presupuestos",
+          "title": "Contacto Comercial",
+          "email": "presupuestos@pretan.com.ar",
+          "phone": "0249 445-2759",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Contacto funcional directo. Empresa industrial en Tandil — decisor probable: gerente general o dueño.",
+          "data_sources": [
+            "Sitio web",
+            "Nosis"
+          ]
+        }
+      ],
+      "notes": "Pretan Argentina SA, CUIT 30710090552. Ruta 226 km 172.5, Tandil, Buenos Aires. Fabrican sistemas de prefabricados de hormigón. Fundada 2004 (refundación de Pretensados Tandil)."
+    },
+    {
+      "id": 7,
+      "name": "Eni",
+      "category": "auto",
+      "industry": "Lubricantes / Energía",
+      "website": "https://oilproducts.eni.com",
+      "linkedin_company": "https://mx.linkedin.com/company/eni",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Distribución Argentina",
+          "title": "Contacto Regional",
+          "email": "lubricantes@enilive.com",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email regional de lubricantes. Multinacional italiana — buscar contacto local del distribuidor argentino.",
+          "data_sources": [
+            "Sitio web Enilive"
+          ]
+        }
+      ],
+      "notes": "Eni es multinacional italiana de energía y lubricantes. En Argentina opera como Eni Argentina Exploración y Explotación SA, Av. Chiclana 3345 Piso 5, CABA. Para patrocinios deportivos locales, mejor contactar al distribuidor nacional."
+    },
+    {
+      "id": 8,
+      "name": "Pradecon",
+      "category": "auto",
+      "industry": "Construcción",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@pradeconracing",
+      "contacts": [
+        {
+          "name": "María Fernanda Dominguez",
+          "title": "Gerente",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/maría-fernanda-dominguez-b44584311",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "andres martinez",
+          "title": "Coordinador",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/andres-martinez-6bb3593b",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección",
+          "title": "Gerencia General",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital confirmada. Empresa con visibilidad muy baja.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Empresa de construcción argentina. Presencia online no confirmada. Recomendado: contactar vía equipo de TC que sponsorean.",
+      "scraped_at": "2026-06-27 20:29"
+    },
+    {
+      "id": 9,
+      "name": "Walkers",
+      "category": "auto",
+      "industry": "Snacks / Golosinas",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@chule",
+      "contacts": [
+        {
+          "name": "Daniel Walker",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://cl.linkedin.com/in/danielwalkerdelrio",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Walkers Lyttonf",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://co.linkedin.com/in/walkers-lyttonf-862771378",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección Comercial",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Marca local argentina con presencia online muy limitada. No se encontraron datos de contacto públicos.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Walkers en contexto TC argentino es una marca de snacks/golosinas local. No confundir con Walkers UK (PepsiCo). Sin datos de contacto público disponibles.",
+      "scraped_at": "2026-06-27 20:29"
+    },
+    {
+      "id": 10,
+      "name": "Cachamai",
+      "category": "auto",
+      "industry": "Yerba Mate / Infusiones",
+      "website": "https://cachamai.com.ar",
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Patricia Monkowski",
+          "title": "Directora de Marketing",
+          "email": null,
+          "phone": "(0341) 492-1150",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 5,
+          "score_reason": "Directora de Marketing de Cachamai — cargo de máxima decisión para sponsorships",
+          "data_sources": [
+            "Google",
+            "Rrppnet"
+          ]
+        },
+        {
+          "name": "Atención al Consumidor",
+          "title": "Contacto General",
+          "email": "atencionalconsumidor@cachamai.com",
+          "phone": "(0341) 492-1150",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email genérico de atención al consumidor",
+          "data_sources": [
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Marca de yerba mate y té. Cachay SA, Ruta Nac. 9 Km. 291, Villa Gob. Galvez, Santa Fe. Filial de Grupo Arcor. Patrón email probable: pmonkowski@cachamai.com.ar"
+    },
+    {
+      "id": 11,
+      "name": "GS Bio",
+      "category": "auto",
+      "industry": "Biotecnología Médica / Implantes Quirúrgicos",
+      "website": "https://gsbio.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/gs-bio",
+      "instagram": "@gsbioarg",
+      "contacts": [
+        {
+          "name": "Gerencia General",
+          "title": "Gerencia / Dirección Comercial",
+          "email": null,
+          "phone": "+54 351 471-7506",
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/gs-bio",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa de 20 años en implantes quirúrgicos. Decisor principal es el director comercial o gerente general.",
+          "data_sources": [
+            "Sitio web",
+            "InfoNegocios",
+            "LinkedIn"
+          ]
+        },
+        {
+          "name": "Sofía Díaz",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/sofía-díaz-7155a020a",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Andrés Gagliardi",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/andrés-gagliardi-58b21a85",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "GS BIO Implantes Quirúrgicos SA. Rivadeo 1570 Piso 4, Alta Córdoba, Córdoba. Sponsor de Kevin Candela en TC. Empresa con fuerte presencia nacional pero foco médico.",
+      "scraped_at": "2026-06-27 20:31"
+    },
+    {
+      "id": 12,
+      "name": "Sigas",
+      "category": "auto",
+      "industry": "Gas / Sistemas de Conducción",
+      "website": "https://www.grupodema.com.ar",
+      "linkedin_company": null,
+      "instagram": "@superdeportivosarg",
+      "contacts": [
+        {
+          "name": "carina kostenberg",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/carina-kostenberg-36a939113",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Agustín Contrera Encina",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/agustín-contrera-encina-8146a41a6",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Grupo Dema",
+          "title": "Área Comercial",
+          "email": "dema@grupodema.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sigas es una marca de Grupo Dema para conducción de gas. Sin contactos de marketing específicos.",
+          "data_sources": [
+            "Sitio web Grupo Dema",
+            "Email guessing (verified)"
+          ]
+        }
+      ],
+      "notes": "Sigas es la marca de Grupo Dema para caños de polietileno y acero para gas. Contactar a Grupo Dema para temas de sponsorship y marketing.",
+      "scraped_at": "2026-06-27 20:32"
+    },
+    {
+      "id": 13,
+      "name": "Bremen",
+      "category": "auto",
+      "industry": "Herramientas / Autopartes",
+      "website": "https://bremen.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/bremen-tools-argentina-s-a",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Clara Cicarelli",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ccicarelli",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Inés Sánchez de Vera",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/inessanchezdevera",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Área Comercial Bremen Tools",
+          "title": "Gerencia Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/bremen-tools-argentina-s-a",
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin contacto de marketing específico encontrado públicamente. 2097 seguidores en LinkedIn.",
+          "data_sources": [
+            "LinkedIn",
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Bremen Tools Argentina SA. Av. Gral. Juan Domingo Perón 4749, Benavídez, Buenos Aires. 30+ años en herramientas manuales. Directorio en ContactOut con 51 empleados.",
+      "scraped_at": "2026-06-27 20:33"
+    },
+    {
+      "id": 14,
+      "name": "Coiro",
+      "category": "auto",
+      "industry": "Automovilismo / Preparación de Autos",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Sol Ozzan",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/sol-ozzan/es",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Coiro Dole Racing",
+          "title": "Dirección del Equipo",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Coiro Dole Racing es un equipo de preparación de carrocerías para TC. El director es el decisor.",
+          "data_sources": [
+            "Motorsport.com",
+            "Google"
+          ]
+        },
+        {
+          "name": "Susan Lasecki-Coiro",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/susanlaseckicoiro",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Coiro Dole Racing: equipo especializado en la preparación de carrocerías de fibra de vidrio para TC según especificaciones ACTC. No es un sponsor externo sino un equipo de competición.",
+      "scraped_at": "2026-06-27 20:34"
+    },
+    {
+      "id": 15,
+      "name": "Bianchi",
+      "category": "auto",
+      "industry": "Remolques y Semiremolques / Metalúrgica",
+      "website": "https://www.bianchisa.com.ar",
+      "linkedin_company": null,
+      "instagram": "@eubianchi",
+      "contacts": [
+        {
+          "name": "Nicolas Bianchi",
+          "title": "director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/nicolasfbianchi",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Industrias Bianchi SA",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Probable empresa familiar. Director/dueño toma decisiones de patrocinio.",
+          "data_sources": [
+            "Facebook",
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Industrias Bianchi SA, José León Suárez, Buenos Aires. Fabricación de remolques y semiremolques. En contexto TC probablemente sponsor de un piloto específico.",
+      "scraped_at": "2026-06-27 20:36"
+    },
+    {
+      "id": 16,
+      "name": "Entrecor",
+      "category": "auto",
+      "industry": "Packaging / Cartón Corrugado",
+      "website": "https://www.entrecor.com.ar",
+      "linkedin_company": null,
+      "instagram": "@entrecor.sa",
+      "contacts": [
+        {
+          "name": "Noel Losada",
+          "title": "Responsable",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/noel-losada-049baa15",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "MARIANO TAMBORINI",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/mariano-tamborini-830289149",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Contacto Empresa",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "PyME industrial. Fundadores: familia Raices y Losada. Decisor: gerente general.",
+          "data_sources": [
+            "Sitio web",
+            "Cadena Avícola"
+          ]
+        }
+      ],
+      "notes": "Entrecor SA, CUIT 30606572049. Ruta 14 km 124, Concepción del Uruguay, Entre Ríos. Productora de cartón corrugado y embalajes. Fundada 1984.",
+      "scraped_at": "2026-06-27 20:37"
+    },
+    {
+      "id": 17,
+      "name": "Todo Rulemanes",
+      "category": "auto",
+      "industry": "Rodamientos / Autopartes",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@instrumaqs.a",
+      "contacts": [
+        {
+          "name": "Luis Acosta",
+          "title": "Directora",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://py.linkedin.com/in/luis-acosta-4a772755",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Luis Javier Gavilan",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://py.linkedin.com/in/luis-javier-gavilan-4611b0218",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Gerencia",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital confirmada. Distribuidor de rodamientos local.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Distribuidor de rodamientos y rulemanes en Argentina. Presencia online muy limitada. Recomendado: contactar vía equipo TC que patrocinan.",
+      "scraped_at": "2026-06-27 20:37"
+    },
+    {
+      "id": 18,
+      "name": "Brocart",
+      "category": "auto",
+      "industry": "Tecnología Vial / Seguridad",
+      "website": "https://www.brocart.com.ar",
+      "linkedin_company": null,
+      "instagram": "@brocart__",
+      "contacts": [
+        {
+          "name": "Marcio Ruiz Diaz",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://py.linkedin.com/in/marcio-ruiz-diaz-281393282",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dário Da Costa",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ao.linkedin.com/in/dário-da-costa-02b708224",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "CUIT 30715133101. Sin datos de marketing públicos.",
+          "data_sources": [
+            "W20 Argentina",
+            "CUIT Online"
+          ]
+        }
+      ],
+      "notes": "Brocart SA, CUIT 30715133101, Rosario, Santa Fe. Empresa de tecnología vial — cámaras e inteligencia para rutas. Perfil publicado en Boletín Oficial.",
+      "scraped_at": "2026-06-27 20:38"
+    },
+    {
+      "id": 19,
+      "name": "MC Pinturas / Sherwin Williams Argentina",
+      "category": "auto",
+      "industry": "Pinturas / Recubrimientos",
+      "website": "https://sherwin.com.ar",
+      "linkedin_company": "https://www.linkedin.com/company/sherwin-williams-argentina-iycsa",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Laura Caro",
+          "title": "Gerente Línea General Industry",
+          "email": null,
+          "phone": "0-810-22-26567",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Gerente de la línea industrial — autoridad directa en patrocinios del sector automotriz/agro",
+          "data_sources": [
+            "AgroActiva",
+            "Maquinac"
+          ]
+        },
+        {
+          "name": "Industria Sherwin Williams",
+          "title": "Contacto Industrial",
+          "email": "industria@sherwin.com.ar",
+          "phone": "0-810-22-26567",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email sectorial general",
+          "data_sources": [
+            "Sitio web Sherwin Williams Argentina"
+          ]
+        }
+      ],
+      "notes": "MC Pinturas es distribuidor oficial de Sherwin Williams en Argentina interior (Córdoba, Santa Fe, Buenos Aires). Oficina central: Hipólito Yrigoyen 1579, Ciudadela, Buenos Aires. MC Pinturas: Merced 1227, Pergamino / Ruta 178 km 163.5, Armstrong, Santa Fe."
+    },
+    {
+      "id": 20,
+      "name": "Volcadores",
+      "category": "auto",
+      "industry": "Transporte / Logística",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@jorcastelo",
+      "contacts": [
+        {
+          "name": "Nicolás Mansilla",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/nicolás-mansilla",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Michel Di Siervi",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/micheldisiervi",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Gerencia",
+          "title": "Dirección",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital confirmada. Empresa de camiones volcadores o afín.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Marca sponsor en contexto TC. Sin presencia web verificada. Probablemente empresa de transporte o maquinaria. Recomendado: búsqueda adicional o contacto via ACTC.",
+      "scraped_at": "2026-06-27 20:38"
+    },
+    {
+      "id": 21,
+      "name": "Akron",
+      "category": "auto",
+      "industry": "Lubricantes",
+      "website": "https://akronlubricantes.com",
+      "linkedin_company": null,
+      "instagram": "@formulaunoargentina",
+      "contacts": [
+        {
+          "name": "Hugo Franco",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/hugo-e-franco",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Nicolas Karlen",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/nicolas-karlen-259551131",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Contacto Argentina",
+          "title": "Área Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Empresa mexicana con presencia en Argentina. Sin contacto local específico confirmado.",
+          "data_sources": [
+            "Sitio web",
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Akron® Lubricantes: empresa mexicana con 30+ años, distribuye en 9 países de Latam. Sitio en Argentina: akron.com.ar. Manufactura y comercializa aceites, grasas y aditivos.",
+      "scraped_at": "2026-06-27 20:40"
+    },
+    {
+      "id": 22,
+      "name": "Allochis Kubota",
+      "category": "auto",
+      "industry": "Maquinaria Agrícola",
+      "website": "https://www.allochis.com",
+      "linkedin_company": null,
+      "instagram": "@allochis_argentina",
+      "contacts": [
+        {
+          "name": "Kinsey Fabio",
+          "title": "Brand Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/kinsey-fabio-b4ba2868",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Área Comercial Allochis",
+          "title": "Gerencia Comercial",
+          "email": "recepcion@allochis.com",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa familiar fundada 1992 en Ferré, BsAs. Decisor: José Luis Allochis o gerente designado.",
+          "data_sources": [
+            "Sitio web",
+            "Google",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "LinkedIn",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/anh-vu-a03954bb",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Allochis SA, Ferré, Buenos Aires. Fundada por José Luis Allochis. Fabrica cabezales cosechadores de maíz. 11.000 m², 75 empleados. Kubota: empresa japonesa, distribuidor argentino Mojón Uno.",
+      "scraped_at": "2026-06-27 20:41"
+    },
+    {
+      "id": 23,
+      "name": "Morel Vulliez",
+      "category": "auto",
+      "industry": "Acopio / Agro / Seguros Agrícolas",
+      "website": "https://www.morelvulliez.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/morel-vulliez-s-a",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Área Comercial / Marketing",
+          "title": "Gerencia de Marketing",
+          "email": "contacto@morelvulliez.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/morel-vulliez-s-a",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Email de contacto directo de la empresa. Sin nombre de responsable de marketing confirmado.",
+          "data_sources": [
+            "Sitio web",
+            "LinkedIn"
+          ]
+        }
+      ],
+      "notes": "Morel Vulliez SA, Monte Maíz, Córdoba. Acopio de cereales y oleaginosas, venta de seguros e insumos agrícolas, exportación de maní. Exportadora de Córdoba. CUIT 30708563311."
+    },
+    {
+      "id": 24,
+      "name": "Motorcraft Argentina",
+      "category": "auto",
+      "industry": "Autopartes / Ford",
+      "website": "https://www.ford.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/ford-argentina",
+      "instagram": "@fordargentina",
+      "contacts": [
+        {
+          "name": "Sebastián Trotta",
+          "title": "Director de Marketing y Ventas de Ford Argentina",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 5,
+          "score_reason": "Director de Marketing y Ventas — máxima autoridad para sponsorships en Ford Argentina",
+          "data_sources": [
+            "Sala de Prensa Ford",
+            "iProfesional",
+            "Infonegocios"
+          ]
+        },
+        {
+          "name": "Prensa Ford Argentina",
+          "title": "Relaciones Institucionales / Prensa",
+          "email": "media@ford.com",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Email de prensa global — punto de contacto institucional",
+          "data_sources": [
+            "Sala de Prensa Ford"
+          ]
+        }
+      ],
+      "notes": "Motorcraft es la marca de repuestos originales de Ford. Sebastián Trotta asumió Director de Marketing y Ventas en julio 2022, con 25 años de trayectoria en Ford (Argentina, Chile, México, Perú). Email patrón probable: strotta@ford.com"
+    },
+    {
+      "id": 25,
+      "name": "Omnicraft Argentina",
+      "category": "auto",
+      "industry": "Autopartes / Ford",
+      "website": "https://www.ford.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/ford-argentina",
+      "instagram": "@fordargentina",
+      "contacts": [
+        {
+          "name": "Sebastián Trotta",
+          "title": "Director de Marketing y Ventas de Ford Argentina",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 5,
+          "score_reason": "Director de Marketing y Ventas de Ford Argentina — decisor para Omnicraft (marca de repuestos multimarca de Ford)",
+          "data_sources": [
+            "Sala de Prensa Ford"
+          ]
+        },
+        {
+          "name": "Prensa Ford Argentina",
+          "title": "Relaciones Institucionales",
+          "email": "media@ford.com",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Email de prensa institucional",
+          "data_sources": [
+            "Sala de Prensa Ford"
+          ]
+        }
+      ],
+      "notes": "Omnicraft es la marca de repuestos multimarca de Ford. Mismo equipo de marketing que Motorcraft / Ford Argentina."
+    },
+    {
+      "id": 26,
+      "name": "Quick Lane Argentina",
+      "category": "auto",
+      "industry": "Servicio Automotriz / Ford",
+      "website": "https://www.ford.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/ford-argentina",
+      "instagram": "@fordargentina",
+      "contacts": [
+        {
+          "name": "Sebastián Trotta",
+          "title": "Director de Marketing y Ventas de Ford Argentina",
+          "email": "sebastian.trotta@ford.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 5,
+          "score_reason": "Decisor para marca Quick Lane (centros de servicio de Ford)",
+          "data_sources": [
+            "Sala de Prensa Ford",
+            "Email guessing (guessed)"
+          ]
+        },
+        {
+          "name": "Marcelo Torres",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/marcelo-torres-658102223",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Juan Ignacio Aranda",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/juan-ignacio-aranda-74609b269",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Quick Lane es la red de centros de servicio rápido de Ford. Mismo marketing que Ford Argentina.",
+      "scraped_at": "2026-06-27 20:42"
+    },
+    {
+      "id": 27,
+      "name": "TiendaFord.ar",
+      "category": "auto",
+      "industry": "E-commerce / Ford",
+      "website": "https://tiendaford.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/ford-argentina",
+      "instagram": "@fordargentina",
+      "contacts": [
+        {
+          "name": "Sebastián Trotta",
+          "title": "Director de Marketing y Ventas de Ford Argentina",
+          "email": "sebastian.trotta@tiendaford.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 5,
+          "score_reason": "Director de Marketing — responsable del canal digital de Ford Argentina",
+          "data_sources": [
+            "Sala de Prensa Ford",
+            "Email guessing (guessed)"
+          ]
+        },
+        {
+          "name": "Lisa Materazzo",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/lmaterazzo",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Lisa Williams",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/lisa-williams-58989a206",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "TiendaFord.ar: plataforma e-commerce oficial de Ford Argentina. Marketing gestionado por el mismo equipo de Ford Argentina.",
+      "scraped_at": "2026-06-27 20:43"
+    },
+    {
+      "id": 28,
+      "name": "JDM",
+      "category": "auto",
+      "industry": "Autopartes",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@jdm_arg",
+      "contacts": [
+        {
+          "name": "Ramiro JDM",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ramiro-jdm-4a17722b8",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Martín Jofré Davighi",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/martín-jofré-davighi-5a9a1822b",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección Comercial",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin datos públicos confirmados. JDM en contexto argentino puede referir a distribuidores de repuestos o autopartes.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "JDM Argentina en contexto TC. Sin datos web verificados. Posiblemente distribuidor de autopartes. Buscar en equipo que patrocinan.",
+      "scraped_at": "2026-06-27 20:44"
+    },
+    {
+      "id": 29,
+      "name": "Giannitti",
+      "category": "auto",
+      "industry": "Autopartes / Repuestos",
+      "website": "https://vgiannini.com.ar",
+      "linkedin_company": null,
+      "instagram": "@giannitti_29",
+      "contacts": [
+        {
+          "name": "Pablo Giannitti",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/pablo-giannitti-54539a31",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Victorio Giannini SA",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": "+54-911-4250-1967",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa argentina de autopiezas con 60+ años. Decisor probable: director o gerente comercial.",
+          "data_sources": [
+            "Sitio web",
+            "Google",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "Maximiliano Giannitti",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/maximiliano-giannitti-023ba313",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Victorio Giannini SA, Quilmes, Buenos Aires. Fabrica y distribuye motores de arranque, alternadores y accesorios. 60+ años en el mercado argentino.",
+      "scraped_at": "2026-06-27 20:47"
+    },
+    {
+      "id": 30,
+      "name": "Pollos Bonnin",
+      "category": "auto",
+      "industry": "Avicultura / Alimentación",
+      "website": "https://bonninhnos.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/bonnin-hnos",
+      "instagram": "@angeldimariajm",
+      "contacts": [
+        {
+          "name": "Andrea G. Mangino Olivieri S.",
+          "title": "Brand Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://mx.linkedin.com/in/andrea-g-mangino-olivieri-s-967b04123",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Bonnin Hnos SA",
+          "title": "Dirección Comercial / Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/bonnin-hnos",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa avícola familiar de 40+ años. Decisor: directivo de la familia Bonnin.",
+          "data_sources": [
+            "Sitio web",
+            "LinkedIn"
+          ]
+        },
+        {
+          "name": "Verónica Wetzel",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/verónica-wetzel-a5764045",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Bonnin Hnos SA, km 151.5 RN14, Colón, Entre Ríos. Empresa avícola con 40+ años. Sponsor probablemente de piloto de TN de la región del litoral.",
+      "scraped_at": "2026-06-27 20:48"
+    },
+    {
+      "id": 31,
+      "name": "Colcar",
+      "category": "auto",
+      "industry": "Automotriz / Concesionario Mercedes-Benz",
+      "website": "https://colcar.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/colcarcba",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Marina Desco",
+          "title": "Especialista en Marketing",
+          "email": null,
+          "phone": "+54-351-2694640",
+          "whatsapp": "+54-351-2694640",
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Marketing Specialist de Colcar Merbus. Ejecuta acciones de marketing del concesionario.",
+          "data_sources": [
+            "LinkedIn"
+          ]
+        },
+        {
+          "name": "RRHH / Marketing Colcar",
+          "title": "Contacto Corporativo",
+          "email": "rrhh@colcarcordoba.com.ar",
+          "phone": "+54-351-2694640",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email de RRHH — solicitar redireccionamiento a área de marketing",
+          "data_sources": [
+            "Google",
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Colcar Merbus: concesionario oficial Mercedes-Benz con 30+ años. Av. Agustín Tosco, Córdoba. Comercializa autos, vans, camiones y buses Mercedes-Benz."
+    },
+    {
+      "id": 32,
+      "name": "SinCulpa",
+      "category": "auto",
+      "industry": "Indumentaria / Moda",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Raquel Sofia Aliandri",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/raquel-sofia-aliandri-83792135",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Carla Renzone",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/carla-renzone-15404359",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección de Marca",
+          "title": "Fundador / Director Creativo",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Marca de indumentaria argentina sin presencia web verificada. Buscar en Instagram.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "SinCulpa: marca de indumentaria/moda argentina. Sin presencia web verificada. Buscar perfil en Instagram directamente. En marcas de moda, el/la fundador/a suele ser el decisor de patrocinios.",
+      "scraped_at": "2026-06-27 20:48"
+    },
+    {
+      "id": 33,
+      "name": "EvoPro",
+      "category": "auto",
+      "industry": "Tecnología / Simuladores de Conducción",
+      "website": "https://www.netracer.com.ar",
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Norbert Forintos, PhD",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://hu.linkedin.com/in/norbertforintos/hu",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Imre Toth",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://hu.linkedin.com/in/imre-toth-54291a95",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "NetRacer / EvoPro",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": "+54 9 11 3767 8909",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "EvoPro en Argentina son simuladores de conducción. Sin contacto de marketing específico.",
+          "data_sources": [
+            "NetRacer Argentina",
+            "Sitio web (scraping)"
+          ]
+        }
+      ],
+      "notes": "EvoPro son simuladores de conducción profesionales distribuidos en Argentina por NetRacer. Para sponsorships automovilísticos, buscar al responsable comercial de la marca en Argentina.",
+      "scraped_at": "2026-06-27 20:51"
+    },
+    {
+      "id": 34,
+      "name": "Wisa",
+      "category": "auto",
+      "industry": "Industria (rubro no confirmado)",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@enzojfernandez",
+      "contacts": [
+        {
+          "name": "Jorge Manuel Rios",
+          "title": "Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://pa.linkedin.com/in/jorge-manuel-rios-22a9343",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Ana Frias",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://pa.linkedin.com/in/ana-frias-1155b6a8",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital confirmada en Argentina para esta marca en contexto TC.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Wisa en contexto TC argentino. Sin datos web verificados. Posiblemente empresa industrial local. Recomendado: búsqueda en ACTC o vía piloto patrocinado.",
+      "scraped_at": "2026-06-27 20:51"
+    },
+    {
+      "id": 35,
+      "name": "Sports.bet.ar",
+      "category": "auto",
+      "industry": "Apuestas Deportivas Online",
+      "website": "https://sports.bet.ar",
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Área de Patrocinios / Marketing",
+          "title": "Contacto Marketing",
+          "email": "soporte@sportsbet.bet.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email de soporte general — solicitar redireccionamiento a área de marketing y patrocinios",
+          "data_sources": [
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Sports.bet.ar: plataforma de apuestas deportivas y casino del IPLyCB (Provincia de Buenos Aires). Operada por Argenbingo SA y otros. Para propuestas comerciales, contactar directamente el equipo de marketing."
+    },
+    {
+      "id": 36,
+      "name": "GTLogistic",
+      "category": "auto",
+      "industry": "Logística / Transporte",
+      "website": "https://gtlogistics.com.ar",
+      "linkedin_company": null,
+      "instagram": "@als.logistic",
+      "contacts": [
+        {
+          "name": "Ana Isabel Garza",
+          "title": "Brand manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://mx.linkedin.com/in/ana-isabel-garza-9962579a",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Andrea G. Mangino Olivieri S.",
+          "title": "Brand Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://mx.linkedin.com/in/andrea-g-mangino-olivieri-s-967b04123",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "GT Logistics Argentina",
+          "title": "Contacto Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Página de contacto disponible. Sin nombre de responsable de marketing público.",
+          "data_sources": [
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "GT Logistics Argentina: soluciones logísticas integrales. Sitio con formulario de contacto. Para propuestas de sponsorship, contactar vía formulario pidiendo al área comercial.",
+      "scraped_at": "2026-06-27 20:52"
+    },
+    {
+      "id": 37,
+      "name": "Proyección Electroluz",
+      "category": "auto",
+      "industry": "Iluminación / Infraestructura Eléctrica",
+      "website": "https://www.electroluz.com.ar",
+      "linkedin_company": null,
+      "instagram": "@electroluz_electricidad",
+      "contacts": [
+        {
+          "name": "Jorge Faccioli",
+          "title": "Director",
+          "email": null,
+          "phone": "+543482421940",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Director de la empresa — decisor en empresas de este tamaño",
+          "data_sources": [
+            "ON24 Santa Fe",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "Andres Matias Gaitan",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/andres-matias-gaitan-9b3797310",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Área de Contacto",
+          "title": "Contacto General",
+          "email": null,
+          "phone": "+543482421940",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Formulario de contacto disponible en el sitio web",
+          "data_sources": [
+            "Sitio web",
+            "Sitio web (scraping)"
+          ]
+        }
+      ],
+      "notes": "Proyección Electroluz SRL, fundada 1962 en Reconquista, Santa Fe. 60+ años, 500+ empleados, 8 unidades de negocio. Inversión USD 3M+ reciente en expansión. Obras de energía aéreas y subterráneas.",
+      "scraped_at": "2026-06-27 20:56"
+    },
+    {
+      "id": 38,
+      "name": "Chemes",
+      "category": "auto",
+      "industry": "Industria (rubro no confirmado)",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Jorge Chemes",
+          "title": "director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/jorge-chemes-704b0016",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Santiago Chemes",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/santiago-chemes-13333217",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Gerencia",
+          "title": "Dirección",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Marca sponsor en contexto TC/TN argentino. Sin datos web verificados. Buscar vía ACTC o piloto patrocinado.",
+      "scraped_at": "2026-06-27 20:57"
+    },
+    {
+      "id": 39,
+      "name": "Corgian Power Machine",
+      "category": "auto",
+      "industry": "Maquinaria / Industria",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Sergio Corian",
+          "title": "responsable",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/sergiocorian",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Mariano Cornejo",
+          "title": "responsable",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/marianocornejo",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección",
+          "title": "Gerencia General",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Empresa de maquinaria/industria argentina. Sin datos web públicos. Buscar directamente en ACTC o piloto patrocinado.",
+      "scraped_at": "2026-06-27 20:57"
+    },
+    {
+      "id": 40,
+      "name": "Avalon Capital",
+      "category": "auto",
+      "industry": "Finanzas / Inversiones",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@avaloncapitalllc",
+      "contacts": [
+        {
+          "name": "Ed Tavernier",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/ed-tavernier-8306a115b",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "alan Serna",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://mx.linkedin.com/in/alan-serna-1b783a51",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección Comercial",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia web Argentina verificada. Múltiples empresas con este nombre en distintos países.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Avalon Capital Argentina: empresa financiera. No confirmada en directorios digitales. Buscar vía piloto o equipo patrocinado para obtener contacto directo.",
+      "scraped_at": "2026-06-27 20:58"
+    },
+    {
+      "id": 41,
+      "name": "Transportes Dadi SRL",
+      "category": "auto",
+      "industry": "Transporte / Logística",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@transporte_mafloni",
+      "contacts": [
+        {
+          "name": "Dueño / Gerente General",
+          "title": "Dirección",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Empresa de transporte local. Decisor es el dueño directo.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Transportes Dadi SRL: empresa de transporte argentina. Probablemente empresa familiar pequeña. Sponsor de piloto específico en TN. Buscar directamente al titular.",
+      "scraped_at": "2026-06-27 20:58"
+    },
+    {
+      "id": 42,
+      "name": "MS Mesina",
+      "category": "auto",
+      "industry": "Industria / Servicios",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@ms_mesina",
+      "contacts": [
+        {
+          "name": "Jessica Mesina",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/jessica-mesina-2b7ba0317",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Lorrianne Mesina",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/lorriannemesina",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dueño / Gerente",
+          "title": "Dirección",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "MS Mesina: empresa argentina. Sin datos web verificados. Buscar directamente al piloto o equipo patrocinado.",
+      "scraped_at": "2026-06-27 20:59"
+    },
+    {
+      "id": 43,
+      "name": "YPF",
+      "category": "auto",
+      "industry": "Energía / Combustibles / Lubricantes",
+      "website": "https://www.ypf.com",
+      "linkedin_company": "https://ar.linkedin.com/company/ypf",
+      "instagram": "@ypf",
+      "contacts": [
+        {
+          "name": "Gerencia de Marketing",
+          "title": "Marketing Deportivo / Patrocinios",
+          "email": "gerencia.marketing@ypf.com",
+          "phone": "+54 11 54411 0000",
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/ypf",
+          "instagram": "@ypf",
+          "score": 2,
+          "score_reason": "Empresa estatal con departamentos especializados. Sin nombre de responsable de patrocinios deportivos confirmado. Contactar vía central.",
+          "data_sources": [
+            "Sitio web YPF",
+            "English YPF",
+            "Email guessing (possible)"
+          ]
+        },
+        {
+          "name": "Alejandro Martín Nicolini",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/alejandronicolini",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Ornela Bonomi",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ornela-bonomi-91400312",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "YPF SA: empresa de energía estatal argentina. Macacha Güemes 515, CABA. Strong presence in TC a través de YPF Racing/Honda. Buscar en LinkedIn: 'YPF marketing deportivo' o 'sponsorship ACTC'. CEO: Horacio Marín.",
+      "scraped_at": "2026-06-27 21:00"
+    },
+    {
+      "id": 44,
+      "name": "Bridgestone Argentina",
+      "category": "auto",
+      "industry": "Neumáticos",
+      "website": "https://www.bridgestone.com.ar",
+      "linkedin_company": "https://www.linkedin.com/company/bridgestone-argentina-s.a.i.c.",
+      "instagram": "@bridgestoneargentina",
+      "contacts": [
+        {
+          "name": "Marcos Silveira",
+          "title": "Gerente de Marketing",
+          "email": "marcos.silveira@bridgestone.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Gerente de Marketing de Bridgestone Argentina — autoridad de marketing directa",
+          "data_sources": [
+            "Google",
+            "Marketers",
+            "Email guessing (guessed)"
+          ]
+        },
+        {
+          "name": "Rodrigo Escudero",
+          "title": "Director de Prensa y Asuntos Públicos",
+          "email": "rodrigo.escudero@bridgestone.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Director de Prensa — contacto institucional clave para propuestas de sponsorship",
+          "data_sources": [
+            "Marketing Registrado",
+            "Google",
+            "Email guessing (guessed)"
+          ]
+        },
+        {
+          "name": "Ramiro Pineda",
+          "title": "Gerente de Marketing Latinoamérica",
+          "email": "ramiro.pineda@bridgestone.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente de Marketing para la región, involucrado en Copa Libertadores y deportes regionales",
+          "data_sources": [
+            "Google",
+            "F1Latam",
+            "Email guessing (guessed)"
+          ]
+        }
+      ],
+      "notes": "Bridgestone Argentina SAIC, Av. Antártida Argentina 2715, Llavallol, Buenos Aires. Patrocinador oficial de deportes a nivel global. Buscar a Marcos Silveira en LinkedIn.",
+      "scraped_at": "2026-06-27 20:27"
+    },
+    {
+      "id": 45,
+      "name": "Denso Argentina",
+      "category": "auto",
+      "industry": "Autopartes / Electrónica Automotriz",
+      "website": "https://www.denso.com/ar/es/",
+      "linkedin_company": "https://www.linkedin.com/company/denso",
+      "instagram": "@denso_argentina",
+      "contacts": [
+        {
+          "name": "DENSO Manufacturing Argentina",
+          "title": "Gerencia Comercial / Marketing",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Multinacional japonesa con operaciones locales. Sin nombre de responsable de marketing para Argentina confirmado.",
+          "data_sources": [
+            "Sitio web DENSO Argentina"
+          ]
+        },
+        {
+          "name": "Ariel Enrique Roldan Sánchez",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ariel-enrique-roldan-sánchez-7b583466/en",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Christian Oscar Mascanfroni",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/christian-oscar-mascanfroni-014931164",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "DENSO Manufacturing Argentina SA: filial del grupo DENSO japonés. Líder global en sistemas de climatización, sistemas de inyección, bujías y sensores automotrices. Contactar oficina local.",
+      "scraped_at": "2026-06-27 21:01"
+    },
+    {
+      "id": 46,
+      "name": "Paladini",
+      "category": "auto",
+      "industry": "Alimentación / Frigorífico",
+      "website": "https://www.paladini.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/paladini-s.a.",
+      "instagram": "@paladini.argentina",
+      "contacts": [
+        {
+          "name": "Sebastián Paladini",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/sebastianpaladini",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Maria Sclosa",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/mariasclosa",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Contacto Paladini",
+          "title": "Área de Marketing",
+          "email": "contacto.paladini@paladini.com.ar",
+          "phone": "0503348728",
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/paladini-s.a.",
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin nombre de responsable de marketing confirmado. Usar formulario de contacto del sitio web.",
+          "data_sources": [
+            "Sitio web",
+            "LinkedIn",
+            "Sitio web (scraping)",
+            "Email guessing (guessed)"
+          ]
+        }
+      ],
+      "notes": "Paladini SA: empresa líder en fiambres, embutidos y chacinados. Fundada 1923, 2000+ empleados, 70.000 ton/año. Con sede en Rosario. Buscar en LinkedIn: 'Paladini marketing director' o 'gerente marketing Paladini'.",
+      "scraped_at": "2026-06-27 21:02"
+    },
+    {
+      "id": 47,
+      "name": "Lusqtoff",
+      "category": "auto",
+      "industry": "Herramientas / Outdoor / Equipamiento",
+      "website": "https://www.lusqtoff.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/lusqtoff-argentina-s.a.",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Thomas Martinoglio",
+          "title": "Director General",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Director General — toma decisiones estratégicas incluyendo patrocinios",
+          "data_sources": [
+            "RocketReach",
+            "LinkedIn"
+          ]
+        },
+        {
+          "name": "Juan Pablo Pisano",
+          "title": "Gerente Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/juan-pablo-pisano-mba",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente Comercial MBA — responsable de acuerdos comerciales y alianzas",
+          "data_sources": [
+            "LinkedIn",
+            "Lead411"
+          ]
+        },
+        {
+          "name": "Info Lusqtoff",
+          "title": "Contacto General",
+          "email": "info@lusqtoff.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email genérico oficial confirmado",
+          "data_sources": [
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Lusqtoff Argentina SA: 10 años en mercado, 1000+ puntos de venta, 120 servicios técnicos. Máquinas y herramientas para forestación, jardín, hogar e industria. Patrón email probable: jppisano@lusqtoff.com.ar"
+    },
+    {
+      "id": 48,
+      "name": "Del Sol",
+      "category": "auto",
+      "industry": "Industria (rubro por confirmar)",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@delsolconstructora",
+      "contacts": [
+        {
+          "name": "Sebastián Pujato",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/sebastiánpujato/es",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Ignacio Ghisani",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ignacio-ghisani-60797215",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Gerencia",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada para esta marca en contexto TC.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Del Sol: marca sponsor en contexto TC argentino. Múltiples empresas con este nombre. Buscar el auto específico que la lleva y consultar al equipo.",
+      "scraped_at": "2026-06-27 21:03"
+    },
+    {
+      "id": 49,
+      "name": "JPG Racing",
+      "category": "auto",
+      "industry": "Equipos de Automovilismo",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@jpgracing.ok",
+      "contacts": [
+        {
+          "name": "Juan Pablo Gianini",
+          "title": "Fundador / Director del Equipo",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Fundador del equipo — es él el decisor de los patrocinios en el equipo JPG",
+          "data_sources": [
+            "Grupo Volga",
+            "Google"
+          ]
+        },
+        {
+          "name": "Jessica Algarin",
+          "title": "Brand Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/jessicamalgarin",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Anna Frazier",
+          "title": "Brand Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://www.linkedin.com/in/annatfrazier",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "JPG Racing: equipo de automovilismo argentino fundado en 2002 por Juan Pablo Gianini, con base en Salto, Buenos Aires. 20+ años de experiencia en ACTC. Contactar directamente via redes sociales del equipo.",
+      "scraped_at": "2026-06-27 21:03"
+    },
+    {
+      "id": 50,
+      "name": "RUS",
+      "category": "auto",
+      "industry": "Seguros",
+      "website": "https://www.rus.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/ruseguros",
+      "instagram": "@ruseguros",
+      "contacts": [
+        {
+          "name": "Director Rus",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/director-rus-3b062b19",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Santiago Busconi Rus",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/busconirus",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Área de Marketing RUS",
+          "title": "Marketing / Comunicaciones",
+          "email": "area.rus@rus.com.ar",
+          "phone": "0800-444-1441",
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/ruseguros",
+          "instagram": "@ruseguros",
+          "score": 1,
+          "score_reason": "Sin nombre de responsable de marketing confirmado. Empresa con presencia digital pero sin datos individuales.",
+          "data_sources": [
+            "Sitio web",
+            "LinkedIn",
+            "Sitio web (scraping)",
+            "Email guessing (possible)"
+          ]
+        }
+      ],
+      "notes": "RUS / Río Uruguay Seguros: empresa de seguros argentina con amplia red. Concepción del Uruguay, Entre Ríos. Buscar en LinkedIn a gerente de marketing de RUS. Presidente ejecutivo: Juan Carlos Lucio Godoy.",
+      "scraped_at": "2026-06-27 21:04"
+    },
+    {
+      "id": 51,
+      "name": "Rasta",
+      "category": "auto",
+      "industry": "Industria (rubro por confirmar)",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Mariano Ruiz Chirino",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/mariano-ruiz-chirino-0a821a129",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "jorgw rasta",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/jorgw-rasta-853886167",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Rasta: marca sponsor en contexto TC/TN. Sin datos web verificados. Buscar vía equipo o piloto patrocinado.",
+      "scraped_at": "2026-06-27 21:05"
+    },
+    {
+      "id": 52,
+      "name": "Via Jaime",
+      "category": "auto",
+      "industry": "Industria (rubro por confirmar)",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": "@vial_jaime",
+      "contacts": [
+        {
+          "name": "Jaime Costa",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://br.linkedin.com/in/jaime-costa-6a3b2392",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Jaime Sonoda",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://br.linkedin.com/in/jaime-sonoda-66228266",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Dirección",
+          "title": "Gerencia",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "Via Jaime: marca sponsor en contexto TC/TN. Sin datos web verificados.",
+      "scraped_at": "2026-06-27 21:05"
+    },
+    {
+      "id": 53,
+      "name": "Quini 6",
+      "category": "pista",
+      "industry": "Lotería / Juegos de Azar",
+      "website": "https://www.loteriasantafe.gov.ar",
+      "linkedin_company": null,
+      "instagram": "@quini6.oficial",
+      "contacts": [
+        {
+          "name": "Lotería de Santa Fe",
+          "title": "Dirección de Marketing / Comunicaciones",
+          "email": null,
+          "phone": "+54 (342) 4815660",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Organismo público provincial. Sin nombre de director de marketing/sponsorship confirmado. Contactar vía central.",
+          "data_sources": [
+            "Sitio web Lotería Santa Fe"
+          ]
+        },
+        {
+          "name": "marta giberti",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/marta-giberti-675740305",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Omar Ruben Descarrega",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/omar-ruben-descarrega-5624662b4",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Quini 6 es el juego de lotería insignia de la Lotería de Santa Fe. Organismo del Ministerio de Economía de la Provincia de Santa Fe. Oficina Santa Fe: Primera Junta 2724 / Rosario: San Martín 1221.",
+      "scraped_at": "2026-06-27 21:06"
+    },
+    {
+      "id": 54,
+      "name": "Grupo Montanari",
+      "category": "pista",
+      "industry": "Conglomerado Empresarial / Agro",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Grupo Montanari",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Grupo con historial de sponsorship en TC (sponsor oficial confirmado por ACTC). Sin datos individuales.",
+          "data_sources": [
+            "ACTC",
+            "Facebook"
+          ]
+        },
+        {
+          "name": "Raul Labrone",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/raul-labrone-31184bb0",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Grupo Montanari, Pergamino, Buenos Aires. Sponsor oficial del Turismo Carretera (confirmado en sitio oficial ACTC). Buscar en Facebook: MontanariGrupo. Para contacto de marketing, buscar en LinkedIn 'Montanari Pergamino'.",
+      "scraped_at": "2026-06-27 21:06"
+    },
+    {
+      "id": 55,
+      "name": "Mercedes-Benz Camiones y Buses Argentina",
+      "category": "pista",
+      "industry": "Vehículos Comerciales / Automotriz",
+      "website": "https://www.mercedes-benz-trucks.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/mercedesbenzcamionesybusesarg",
+      "instagram": "@MercedesBenzCamionesyBuses_Arg",
+      "contacts": [
+        {
+          "name": "Josefina Furlong",
+          "title": "Directora de Prensa",
+          "email": "josefina.furlong@mercedes-benz-trucks.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Directora de Prensa — contacto principal para propuestas institucionales y de patrocinio",
+          "data_sources": [
+            "Planeta Camión",
+            "Google",
+            "Email guessing (guessed)"
+          ]
+        },
+        {
+          "name": "Raúl Barcesat",
+          "title": "Presidente de Mercedes-Benz Camiones y Buses Argentina",
+          "email": "raul.barcesat@mercedes-benz-trucks.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Presidente — decisor de nivel superior para acuerdos estratégicos",
+          "data_sources": [
+            "Planeta Camión",
+            "Google",
+            "Email guessing (guessed)"
+          ]
+        },
+        {
+          "name": "Rodrigo Machado",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/rodrimachado",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Mercedes-Benz Camiones y Buses Argentina: filial argentina para camiones y ómnibus. Complejo Panamerican Bureau, Torre 2, Munro, Vicente López. Contacto PR: Josefina Furlong.",
+      "scraped_at": "2026-06-27 21:07"
+    },
+    {
+      "id": 56,
+      "name": "Sinteplast",
+      "category": "pista",
+      "industry": "Pinturas / Recubrimientos",
+      "website": "https://www.sinteplast.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/sinteplast",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Alberto Pizzi",
+          "title": "Gerente General",
+          "email": "albertop@sinteplast.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente General — en Sinteplast el GM tiene injerencia directa en acuerdos de sponsorship",
+          "data_sources": [
+            "Revista Mercado",
+            "Email guessing (verified)"
+          ]
+        },
+        {
+          "name": "María Belén Rodríguez",
+          "title": "Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/mabelénrodríguez",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Diego Rodiño",
+          "title": "Responsable en Sinteplast",
+          "email": "diegorodino@sinteplast.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/diego-rodi%C3%B1o",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil de LinkedIn en Sinteplast — cargo específico a confirmar",
+          "data_sources": [
+            "LinkedIn",
+            "Email guessing (verified)"
+          ]
+        }
+      ],
+      "notes": "Sinteplast SA: empresa líder en pinturas con 13 plantas en Latam (7 en Argentina). 16.584 seguidores en LinkedIn. Sponsor de carteles en pista TC. Buscar gerente de marketing en LinkedIn de Sinteplast.",
+      "scraped_at": "2026-06-27 21:08"
+    },
+    {
+      "id": 57,
+      "name": "Trimas Refinish",
+      "category": "pista",
+      "industry": "Pinturas Automotrices / Refinishing",
+      "website": "https://www.sinteplast.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/sinteplast",
+      "instagram": "@trimas.refinish",
+      "contacts": [
+        {
+          "name": "Alberto Pizzi",
+          "title": "Gerente General Sinteplast",
+          "email": "alberto.pizzi@sinteplast.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Trimas Refinish es línea de pinturas automotrices de Sinteplast. Contactar al GM de Sinteplast.",
+          "data_sources": [
+            "Sinteplast",
+            "ColorCar",
+            "Email guessing (verified)"
+          ]
+        },
+        {
+          "name": "Emmanuel Alderete",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/emmanuel-alderete-767593179",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Florencia Córdoba",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/florencia-córdoba-a395b59a",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Trimas Refinish: línea de pinturas para refinishing automotriz de Sinteplast. Teléfonos regionales: Córdoba (0351) 4521-5400 / Rosario (0341) 448-0202 / La Plata (0221) 451-5555. Mismo contacto que Sinteplast.",
+      "scraped_at": "2026-06-27 21:09"
+    },
+    {
+      "id": 58,
+      "name": "Heavy Clutch",
+      "category": "pista",
+      "industry": "Embragues / Autopartes",
+      "website": "https://hcembragues.com.ar",
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Yanina Mariel García",
+          "title": "Representante de Marca / Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Representante de marca nombrada en nota de prensa sobre Automechanika. Contacto relevante para propuestas.",
+          "data_sources": [
+            "Taller Actual",
+            "Google"
+          ]
+        },
+        {
+          "name": "Heavy Clutch / HC Embragues",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sitio web con formulario de contacto",
+          "data_sources": [
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "HC Embragues (Heavy Clutch): empresa en Venado Tuerto, Santa Fe. Embragues para vehículos pesados y maquinaria agrícola. Sponsor del premio 'HC Trophy al piloto que más avanza' en TC. Relacionada con ACTC.",
+      "scraped_at": "2026-06-27 21:10"
+    },
+    {
+      "id": 59,
+      "name": "Esco",
+      "category": "pista",
+      "industry": "Representación Industrial / Multisectorial",
+      "website": "https://www.esco.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/esco-argentina",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Armando De Vita",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/armando-de-vita-56526417",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Benjamín Svetliza",
+          "title": "Presidente de ESCO SA",
+          "email": null,
+          "phone": "026 2025 2024",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Presidente de la empresa — en empresas de este tipo el presidente decide los patrocinios",
+          "data_sources": [
+            "La Liga Nacional de Básquetbol",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "Contacto ESCO",
+          "title": "Área Comercial",
+          "email": null,
+          "phone": "026 2025 2024",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sitio web con contacto disponible",
+          "data_sources": [
+            "Sitio web",
+            "Sitio web (scraping)"
+          ]
+        }
+      ],
+      "notes": "ESCO SA: empresa representante de marcas industriales desde 1992 (Oil & Gas, Energía, Alimentos, Minería). Gualeguaychú 763, Paraná, Entre Ríos / San Lorenzo, Santa Fe. Sponsor en La Liga Nacional de Básquetbol.",
+      "scraped_at": "2026-06-27 21:11"
+    },
+    {
+      "id": 60,
+      "name": "Viñas de Balbo",
+      "category": "pista",
+      "industry": "Bodega / Vinos",
+      "website": "https://vinasdebalbo.com",
+      "linkedin_company": null,
+      "instagram": "@vinasdebalbo.ok",
+      "contacts": [
+        {
+          "name": "Ana Lovaglio Balbo",
+          "title": "Gerente de Marketing (Susana Balbo Wines)",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Gerente de Marketing del grupo vinícola Balbo — puede abarcar la marca Viñas de Balbo",
+          "data_sources": [
+            "Vinos y Negocios",
+            "Google"
+          ]
+        },
+        {
+          "name": "Ariel Rodriguez",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ariel-rodriguez-84a68157",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "ARIEL MORENO",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ariel-moreno-65190b173",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Viñas de Balbo: bodega vitivinícola argentina. Distribuida en supermercados (Día). Relacionada con el universo Susana Balbo Wines. Ana Lovaglio Balbo (hija de Susana) maneja marketing del grupo. Mendoza.",
+      "scraped_at": "2026-06-27 21:13"
+    },
+    {
+      "id": 61,
+      "name": "Taraborelli Rent a Car",
+      "category": "pista",
+      "industry": "Alquiler de Autos",
+      "website": "https://www.taraborellirentacar.com",
+      "linkedin_company": null,
+      "instagram": "@taraborellirentacar",
+      "contacts": [
+        {
+          "name": "Taraborelli Rent a Car",
+          "title": "Dirección Comercial / Marketing",
+          "email": null,
+          "phone": "+54 911 2723 1929",
+          "whatsapp": "+54 911 2723 1929",
+          "linkedin": null,
+          "instagram": "@taraborellirentacar",
+          "score": 2,
+          "score_reason": "WhatsApp corporativo principal. 40+ años de experiencia. Decisor probable: dueño o gerente general.",
+          "data_sources": [
+            "Sitio web",
+            "Google"
+          ]
+        },
+        {
+          "name": "Martin Harris",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/martin-harris-a5b49442",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Cecilia Mariel González",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ceciliamg",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Taraborelli Rent a Car: 40+ años en Argentina. Sede principal: Cerrito 1567, CABA. También en Bariloche Airport. Flota 0km. Para propuesta de contenido, contactar via WhatsApp o Instagram.",
+      "scraped_at": "2026-06-27 21:14"
+    },
+    {
+      "id": 62,
+      "name": "Wix Filters Argentina",
+      "category": "pista",
+      "industry": "Filtros Automotrices",
+      "website": "https://www.wixfilters.com/es-ar/",
+      "linkedin_company": null,
+      "instagram": "@wixfiltersargentina",
+      "contacts": [
+        {
+          "name": "WIX Filters Argentina",
+          "title": "Área de Marketing / Contacto Local",
+          "email": "info@mann-hummel.com",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": "@wixfiltersargentina",
+          "score": 1,
+          "score_reason": "Email de la corporación madre MANN+HUMMEL. Sin contacto local argentino identificado.",
+          "data_sources": [
+            "Sitio web WIX Filters",
+            "Facebook"
+          ]
+        }
+      ],
+      "notes": "WIX Filters: marca de filtros de MANN+HUMMEL desde 1939. Disponible para automotor, diesel, agrícola, industrial. Página FB activa: facebook.com/wixfiltersargentina. Buscar representante argentino en LinkedIn."
+    },
+    {
+      "id": 63,
+      "name": "Finning CAT Argentina",
+      "category": "pista",
+      "industry": "Maquinaria Pesada / Caterpillar",
+      "website": "https://www.finning.com/es_AR.html",
+      "linkedin_company": "https://ar.linkedin.com/company/finning",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Área de Marketing Finning",
+          "title": "Marketing / Comunicaciones Corporativas",
+          "email": "contactenos@finning.com",
+          "phone": "0800 2228888",
+          "whatsapp": "+54 91141937305",
+          "linkedin": "https://ar.linkedin.com/company/finning",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Múltiples canales de contacto corporativo. Sin nombre de responsable de marketing argentino confirmado.",
+          "data_sources": [
+            "Sitio web Finning Argentina"
+          ]
+        }
+      ],
+      "notes": "Finning International Argentina: distribuidor confiable de equipos Caterpillar en Argentina, Bolivia, Chile y Uruguay. Socio estratégico local de Caterpillar. Buscar en LinkedIn: 'Finning Argentina marketing'."
+    },
+    {
+      "id": 64,
+      "name": "Cristem",
+      "category": "pista",
+      "industry": "Parabrisas / Vidrios de Seguridad",
+      "website": "https://cristem.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/cristem-sa",
+      "instagram": "@cristemarquitectura",
+      "contacts": [
+        {
+          "name": "Mariano Varela",
+          "title": "Director",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/mariano-varela-90916023",
+          "instagram": null,
+          "score": 4,
+          "score_reason": "Director/a encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Cristem SA",
+          "title": "Dirección Comercial",
+          "email": "ventascristem@cristem.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/cristem-sa",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa nacional con 40+ años. Decisor es director o gerente comercial.",
+          "data_sources": [
+            "Sitio web",
+            "LinkedIn",
+            "Facebook",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "Pablo Larsen",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/pablo-larsen-951a0936",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Cristem SA, Quilmes, Buenos Aires. 40+ años en vidrios de seguridad desde 1973. Planta industrial 8500m². 800+ modelos de parabrisas laminados. Certificación CHAS-ANMAT. Exportadora.",
+      "scraped_at": "2026-06-27 21:14"
+    },
+    {
+      "id": 65,
+      "name": "Italmedica",
+      "category": "pista",
+      "industry": "Salud / Medicina Prepaga",
+      "website": "https://www.italmedicasalud.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/italm%C3%A9dica-salud",
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Área de Marketing Italmédica",
+          "title": "Marketing / Comunicaciones",
+          "email": "info@italmedicasalud.com.ar",
+          "phone": "0800 888 0005",
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/italm%C3%A9dica-salud",
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Email genérico oficial. Empresa de salud vinculada al Hospital Italiano de Rosario.",
+          "data_sources": [
+            "Sitio web",
+            "LinkedIn"
+          ]
+        }
+      ],
+      "notes": "Italmédica Salud: cobertura médica con respaldo del Hospital Italiano de Rosario. Gral. Juan Lavalle 3451, Vicente López, Buenos Aires. Para propuestas de sponsorship, contactar área de marketing."
+    },
+    {
+      "id": 66,
+      "name": "AgroSpray",
+      "category": "pista",
+      "industry": "Agroquímicos / Aplicaciones Agrícolas",
+      "website": "https://agrospray.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/agrosprayargentina",
+      "instagram": "@agrospray",
+      "contacts": [
+        {
+          "name": "Lisandro Falzone",
+          "title": "Director / Contacto Comercial Principal",
+          "email": null,
+          "phone": "+54 341 4634039",
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/agrosprayargentina",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Contacto directo de la empresa mencionado públicamente como responsable",
+          "data_sources": [
+            "Bichos de Campo",
+            "Sitio web"
+          ]
+        },
+        {
+          "name": "Gustavo Ghirardi",
+          "title": "Gerente Técnico",
+          "email": "gghirardi@agrospray.com.ar",
+          "phone": "+54 341 4634039",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Gerente técnico mencionado en prensa — contacto de referencia",
+          "data_sources": [
+            "Bichos de Campo",
+            "Email guessing (verified)"
+          ]
+        },
+        {
+          "name": "Guadalupe de la Torre",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/dltguadalupe",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "AgroSpray: servicios agrícolas especializados en aplicaciones de precisión. Parque Industrial Alvear, Ruta Provincial 21 km 7, CP 2130, Alvear, Santa Fe. Certificación ISO 9001:2015.",
+      "scraped_at": "2026-06-27 21:16"
+    },
+    {
+      "id": 67,
+      "name": "Indual",
+      "category": "pista",
+      "industry": "Industria (rubro por confirmar)",
+      "website": null,
+      "linkedin_company": "https://ar.linkedin.com/company/indual-sa",
+      "instagram": "@in_dual",
+      "contacts": [
+        {
+          "name": "Miguel Mollo",
+          "title": "Gerente",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/miguel-mollo-96366056",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Miguel Angel Mollo",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/miguel-angel-mollo-99855a23",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Indual SA",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/indual-sa",
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Empresa con perfil en LinkedIn pero sin datos adicionales identificados.",
+          "data_sources": [
+            "LinkedIn"
+          ]
+        }
+      ],
+      "notes": "Indual SA: empresa argentina. Perfil en LinkedIn (ar.linkedin.com/company/indual-sa). Rubro exacto y contactos no confirmados. Buscar directamente en LinkedIn.",
+      "scraped_at": "2026-06-27 21:17"
+    },
+    {
+      "id": 68,
+      "name": "VMC",
+      "category": "pista",
+      "industry": "Refrigeración Industrial",
+      "website": "https://vmc.com.ar",
+      "linkedin_company": "https://ar.linkedin.com/company/vmc-refrigeracion",
+      "instagram": "@ARGENTINA",
+      "contacts": [
+        {
+          "name": "VMC Refrigeración SA",
+          "title": "Gerencia Comercial",
+          "email": "vmc.sa@vmc.com.ar",
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/company/vmc-refrigeracion",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa familiar de 65+ años. Decisor probable: gerente general o director comercial.",
+          "data_sources": [
+            "Sitio web VMC",
+            "LinkedIn",
+            "Email guessing (possible)"
+          ]
+        },
+        {
+          "name": "Lina Gonzalez",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://cl.linkedin.com/in/lina-gonzalez-a2bb5773",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Francisco Taverna",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/francisco-taverna-52374544",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "VMC Refrigeración SA: fundada por Victorio Modenesi, 65+ años en el mercado. Rafaela, Santa Fe. Diseño, fabricación y montaje de sistemas de refrigeración industrial para alimentos, química y petroquímica.",
+      "scraped_at": "2026-06-27 21:18"
+    },
+    {
+      "id": 69,
+      "name": "Mercafrio",
+      "category": "pista",
+      "industry": "Refrigeración Industrial / Frío Industrial",
+      "website": "https://mercofrio.com.ar",
+      "linkedin_company": null,
+      "instagram": "@MercadoLibre.Arg",
+      "contacts": [
+        {
+          "name": "MercoFRIO Rafaela",
+          "title": "Gerencia Comercial",
+          "email": null,
+          "phone": "+54 3492 503162",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Teléfono directo de la sede principal. Empresa con presencia nacional.",
+          "data_sources": [
+            "Sitio web MercoFRIO"
+          ]
+        },
+        {
+          "name": "Felipe Núñez Zamorano",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://es.linkedin.com/in/felipe-núñez-zamorano-a41434111",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Vanessa Jaime Germán",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://do.linkedin.com/in/vanessa-jaime-germán-8a004523b",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "MercoFRIO SA: refrigeración industrial para alimentos, química y petroquímica. Sede Rafaela: Av. Roque Sáenz Peña 729, Santa Fe. Sede CABA: Wenceslao Villafañe 43. Centros en Rosario, Tucumán, Neuquén, Paraguay y Uruguay.",
+      "scraped_at": "2026-06-27 21:19"
+    },
+    {
+      "id": 70,
+      "name": "Sabrositos",
+      "category": "pista",
+      "industry": "Snacks / Alimentos para Mascotas",
+      "website": "https://www.sabrositos.com.ar",
+      "linkedin_company": null,
+      "instagram": "@sabrositos_argentina",
+      "contacts": [
+        {
+          "name": "Sabrositos heladería eventos infantiles",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://co.linkedin.com/in/sabrositos-heladería-eventos-infantiles-64b67b51",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Flor Castellanos",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://mx.linkedin.com/in/flor-castellanos-439900b4",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Área Comercial Sabrositos",
+          "title": "Dirección Comercial",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": "@sabrositos_argentina",
+          "score": 1,
+          "score_reason": "Marca de snacks para mascotas. Decisor probable: dueño/gerente general.",
+          "data_sources": [
+            "Instagram",
+            "Sitio web"
+          ]
+        }
+      ],
+      "notes": "Sabrositos Argentina: snacks para mascotas ('Tu mascota elige Sabrositos, tu mascota sabe'). Distribuida por Animal Brothers. Presencia en Instagram activa. Para propuesta, contactar vía Instagram o sitio web.",
+      "scraped_at": "2026-06-27 21:21"
+    },
+    {
+      "id": 71,
+      "name": "AFA",
+      "category": "pista",
+      "industry": "Fútbol / Deporte Nacional",
+      "website": "https://www.afa.com.ar",
+      "linkedin_company": null,
+      "instagram": "@afa",
+      "contacts": [
+        {
+          "name": "Gerencia de Marketing AFA",
+          "title": "Dirección de Marketing y Comunicaciones",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": "@afa",
+          "score": 2,
+          "score_reason": "AFA es organismo de fútbol argentino. Para sponsorship en automovilismo, contactar área de relaciones institucionales.",
+          "data_sources": [
+            "Sitio web AFA"
+          ]
+        },
+        {
+          "name": "Thuba Bagya Martignoni",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://es.linkedin.com/in/martignonithuba",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "miguel monte",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/miguel-monte-5034b2177",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "AFA (Asociación del Fútbol Argentino): presencia en carteles de pista TC como sponsor institucional. Para propuestas audiovisuales, contactar vía formulario en afa.com.ar o área de comunicaciones.",
+      "scraped_at": "2026-06-27 21:22"
+    },
+    {
+      "id": 72,
+      "name": "Dunlop Argentina",
+      "category": "pista",
+      "industry": "Neumáticos",
+      "website": "https://dunlop.com.ar",
+      "linkedin_company": "https://www.linkedin.com/company/dunlop-ar",
+      "instagram": "@neumaticos_dunlop",
+      "contacts": [
+        {
+          "name": "Mariano Pasteris Cuellar",
+          "title": "Gerente de Marketing",
+          "email": "commercial@dunlop.com.ar",
+          "phone": "+54 (11) 4666-1105",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 5,
+          "score_reason": "Gerente de Marketing de Dunlop Tyres Argentina — máxima autoridad de marketing local",
+          "data_sources": [
+            "Marketers by Adlatina",
+            "Google",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "Brenda Yastremiz",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/brenda-yastremiz-a55a3420",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Walter Falco",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/walterfalco",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Dunlop Argentina: distribuido por GEVECO SA, exclusivo importador de Dunlop-Sumitomo-Falken y Ohtsu en Argentina y Uruguay. También en productos industriales de caucho. Teléfono principal: +54 (11) 4666-1105.",
+      "scraped_at": "2026-06-27 21:23"
+    },
+    {
+      "id": 73,
+      "name": "Grupo Electron",
+      "category": "pista",
+      "industry": "Electrodomésticos / Electrónica",
+      "website": "https://www.grupoelectron.com.ar",
+      "linkedin_company": null,
+      "instagram": "@grupo_electron",
+      "contacts": [
+        {
+          "name": "Grupo Electrón Rafaela",
+          "title": "Dirección Comercial",
+          "email": "damagus@damagus.com",
+          "phone": "03420459-6592",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Empresa local con e-commerce activo. Decisor probable: gerente comercial o dueño.",
+          "data_sources": [
+            "Sitio web",
+            "Facebook",
+            "ZoomInfo",
+            "Sitio web (scraping)",
+            "Sitio web (scraping)"
+          ]
+        },
+        {
+          "name": "Leandro Vaira",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/leandro-vaira-b183b1118",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Jose M. Mendoza P.",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ve.linkedin.com/in/jose-m-mendoza-p-a9b9433b",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        }
+      ],
+      "notes": "Grupo Electrón: electrodomésticos y equipamiento para hogar y empresa. Av. Angela de la Casa 1362, S2300 Rafaela, Santa Fe. E-commerce activo. Facebook: grupo.electron.rafaela.",
+      "scraped_at": "2026-06-27 21:24"
+    },
+    {
+      "id": 74,
+      "name": "VMG",
+      "category": "pista",
+      "industry": "Industria (rubro por confirmar)",
+      "website": null,
+      "linkedin_company": null,
+      "instagram": null,
+      "contacts": [
+        {
+          "name": "Francisco Jacob",
+          "title": "responsable",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/francisco-jacob-a923b7242",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Ezequiel Lepre",
+          "title": "Ver perfil LinkedIn",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/ezequiel-lepre-847296256",
+          "instagram": null,
+          "score": 2,
+          "score_reason": "Perfil LinkedIn — cargo a verificar",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Gerencia",
+          "title": "Dirección",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 1,
+          "score_reason": "Sin presencia digital verificada.",
+          "data_sources": [
+            "Google"
+          ]
+        }
+      ],
+      "notes": "VMG: marca sponsor en pista de TC. Sin datos web verificados. Buscar vía ACTC o cartel específico en pista.",
+      "scraped_at": "2026-06-27 21:25"
+    },
+    {
+      "id": 75,
+      "name": "Monster Energy Argentina",
+      "category": "pista",
+      "industry": "Bebidas Energéticas",
+      "website": "https://www.monsterenergy.com",
+      "linkedin_company": "https://www.linkedin.com/company/monster-energy",
+      "instagram": "@monsterenergy",
+      "contacts": [
+        {
+          "name": "Dan McHugh",
+          "title": "Chief Brand Officer Global",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": null,
+          "score": 3,
+          "score_reason": "CBO global de Monster Energy — decisor de patrocinios a nivel mundial",
+          "data_sources": [
+            "RocketReach"
+          ]
+        },
+        {
+          "name": "Bruno Minond",
+          "title": "Manager",
+          "email": null,
+          "phone": null,
+          "whatsapp": null,
+          "linkedin": "https://ar.linkedin.com/in/brunominond",
+          "instagram": null,
+          "score": 3,
+          "score_reason": "Gerente encontrado via LinkedIn",
+          "data_sources": [
+            "LinkedIn",
+            "DuckDuckGo"
+          ]
+        },
+        {
+          "name": "Patrocinios Monster Energy",
+          "title": "Área de Sponsorships",
+          "email": null,
+          "phone": "866-322-4466 ext. 6585",
+          "whatsapp": null,
+          "linkedin": null,
+          "instagram": "@monsterenergy",
+          "score": 2,
+          "score_reason": "Línea directa de patrocinios de Monster Energy global (para Argentina buscar distribuidor local)",
+          "data_sources": [
+            "Monster Energy Contact"
+          ]
+        }
+      ],
+      "notes": "Monster Energy: bebida energética global. Para Argentina, contactar al distribuidor local argentino vía LinkedIn o Instagram. La aprobación de sponsorships locales puede pasar por el representante regional Cono Sur. Teléfono de patrocinios global: 866-322-4466 ext. 6585.",
+      "scraped_at": "2026-06-27 21:26"
+    }
+  ]
+}
