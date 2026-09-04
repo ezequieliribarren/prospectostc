@@ -131,6 +131,41 @@ def ddg(query: str, n=5) -> list[dict]:
         print(f"  {Y}[DDG] {e}{RST}")
         return []
 
+SOCIAL_DIRECTORY_DOMAINS = {
+    "facebook.com","instagram.com","linkedin.com","twitter.com","x.com",
+    "youtube.com","wikipedia.org","mercadolibre.com","mercadolibre.com.ar",
+    "paginasamarillas.com.ar","guiaz.com.ar","indeed.com","glassdoor.com",
+    "google.com","maps.google.com","tiktok.com","pinterest.com",
+    "bing.com","startpage.com","yahoo.com","duckduckgo.com","ecosia.org",
+    "ask.com","baidu.com","qwant.com","cybo.com","dnb.com","grokipedia.com",
+    "docs.rs","younow.com","rocketreach.co","todosnegocios.com","dunsguide.com",
+    "cylex.com.ar","paginasamarillas.com","infoisinfo.com.ar","indicadores.ar",
+}
+
+STOPWORDS_BRAND = {"sa","srl","s","a","de","del","la","el","los","las","y","hnos","group","argentina"}
+
+def domain_matches_brand(domain: str, brand: str) -> bool:
+    """Exige que el dominio tenga relación real con el nombre de la marca."""
+    root_flat = re.sub(r"[^a-z0-9]", "", normalize(domain))
+    words = [w for w in normalize(brand).split() if w not in STOPWORDS_BRAND and len(w) >= 4]
+    if not words:
+        words = [w for w in normalize(brand).split() if w not in STOPWORDS_BRAND]
+    return any(w in root_flat for w in words)
+
+def discover_website(brand: str):
+    """Intenta encontrar el sitio oficial de la marca via DuckDuckGo."""
+    for r in ddg(f'"{brand}" Argentina sitio oficial', n=5):
+        dom = get_domain(r["url"])
+        if not dom: continue
+        root = dom.split("/")[0]
+        if any(root == d or root.endswith("." + d) for d in SOCIAL_DIRECTORY_DOMAINS):
+            continue
+        if not domain_matches_brand(root, brand):
+            continue
+        return f"{urlparse(r['url']).scheme}://{dom}"
+    jitter(1, 2)
+    return None
+
 # ── WEBSITE SCRAPER ─────────────────────────────────────
 def scrape_website(url: str):
     if not url: return [], []
@@ -345,11 +380,22 @@ def guess_contact_email(contact: dict, domain: str, use_smtp: bool) -> tuple[str
 def scrape_brand(brand: dict, use_smtp: bool = True) -> dict:
     name    = brand["name"]
     website = brand.get("website")
-    domain  = get_domain(website)
 
     print(f"\n  {Y}{'━'*54}{RST}")
     print(f"  {BOLD}{W}{name.upper():<32}{RST} {DIM}{brand.get('industry','')}{RST}")
     print(f"  {Y}{'━'*54}{RST}")
+
+    if not website:
+        print(f"  {C}🔎 Buscando sitio oficial…{RST}", end=" ", flush=True)
+        website = discover_website(name)
+        if website:
+            brand["website"] = website
+            print(f"{G}✓ {website}{RST}")
+        else:
+            print(f"{DIM}no encontrado{RST}")
+        jitter(1, 2)
+
+    domain = get_domain(website)
 
     res = {
         "web_emails": [], "web_phones": [],
@@ -523,6 +569,8 @@ def main():
     grp.add_argument("--id",      type=int, metavar="N",   help="Scrape marca ID N")
     grp.add_argument("--name",    type=str, metavar="X",   help="Scrape por nombre")
     grp.add_argument("--missing", action="store_true",     help="Solo marcas sin email")
+    grp.add_argument("--range",   type=str, metavar="A-B",  help="Rango de IDs, ej. 76-273")
+    grp.add_argument("--ids",     type=str, metavar="A,B,C",help="Lista de IDs separados por coma")
     parser.add_argument("--test",    action="store_true",  help="Sin guardar cambios")
     parser.add_argument("--no-smtp", action="store_true",  help="Desactivar verificación SMTP (más rápido)")
     parser.add_argument("--delay",   type=float, default=4,help="Segundos extra entre marcas")
@@ -552,6 +600,14 @@ def main():
     elif args.missing:
         to_do = [b for b in brands if not any(c.get("email") for c in b["contacts"])]
         print(f"{Y}→ {len(to_do)} marcas sin email{RST}")
+    elif args.range:
+        lo, hi = (int(x) for x in args.range.split("-"))
+        to_do = [b for b in brands if lo <= b["id"] <= hi]
+        print(f"{Y}→ {len(to_do)} marcas en rango {lo}-{hi}{RST}")
+    elif args.ids:
+        wanted = {int(x) for x in args.ids.split(",")}
+        to_do = [b for b in brands if b["id"] in wanted]
+        print(f"{Y}→ {len(to_do)} marcas por ID{RST}")
     else:
         to_do = brands
 
